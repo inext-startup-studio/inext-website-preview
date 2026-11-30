@@ -6,4 +6,4 @@
 :HL["/assets/logo-mark.png","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"charte-ethique","h":64,"c":"$Q2"}]]
-0:{"b":"8babce22f778c851c2370cf4dd99b877762f89cb","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"9ad85c103b72e259791b237822ae4812eb1d3ec9","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
