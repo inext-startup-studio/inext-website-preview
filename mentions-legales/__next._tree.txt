@@ -6,4 +6,4 @@
 :HL["/assets/logo-mark.png","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"mentions-legales","h":64,"c":"$Q2"}]]
-0:{"b":"8606a909db9bd2becddf1171dfdb94047d0090af","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"cb66339a11f37f0c497b6c105e2b96f430043801","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
