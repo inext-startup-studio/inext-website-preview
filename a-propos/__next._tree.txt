@@ -9,4 +9,4 @@
 :HL["/assets/art/portfolio.png","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"a-propos","h":64,"c":"$Q2"}]]
-0:{"b":"cb66339a11f37f0c497b6c105e2b96f430043801","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"bae630c88378ada348be1e07398982a0335a13e9","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
