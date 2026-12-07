@@ -1,5 +1,5 @@
-:HL["/_next/static/chunks/23vcqvyc4mkvx.css","style"]
+:HL["/_next/static/chunks/1pv42tj67a2sr.css","style"]
 :HL["/assets/logo-mark.png","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"3df1a7812d4548d2f402504a9e797946b4428576","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"bbdd406c6acca08a09e7c5a61c160b161831f2b2","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
